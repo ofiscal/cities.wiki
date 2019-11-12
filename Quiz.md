@@ -1,4 +1,3 @@
-# quiz
 For each of these questions,
 
 you can use examples I talked about,
